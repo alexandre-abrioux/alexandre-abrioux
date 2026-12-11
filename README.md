@@ -153,10 +153,10 @@ My submission to Gitcoin's [Hack New Golem bounty](https://gitcoin.co/issue/gole
   <summary>:zap: Recent GitHub Activity (public repositories only)</summary>
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#21](https://github.com/samir-roy/code-bridge.nvim/pull/21) in [samir-roy/code-bridge.nvim](https://github.com/samir-roy/code-bridge.nvim)
-2. 🗣 Commented on [#1](https://github.com/alexandre-abrioux/webextension-helper/issues/1#issuecomment-7084633990) in [alexandre-abrioux/webextension-helper](https://github.com/alexandre-abrioux/webextension-helper)
-3. 🔒 Closed issue [#1](https://github.com/alexandre-abrioux/webextension-helper/issues/1) in [alexandre-abrioux/webextension-helper](https://github.com/alexandre-abrioux/webextension-helper)
-4. 🎉 Merged PR [#10](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/pull/10) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
+1. 🎉 Merged PR [#21](https://github.com/samir-roy/code-bridge.nvim/pull/21) in [samir-roy/code-bridge.nvim](https://github.com/samir-roy/code-bridge.nvim)
+2. 💪 Opened PR [#21](https://github.com/samir-roy/code-bridge.nvim/pull/21) in [samir-roy/code-bridge.nvim](https://github.com/samir-roy/code-bridge.nvim)
+3. 🗣 Commented on [#1](https://github.com/alexandre-abrioux/webextension-helper/issues/1#issuecomment-7084633990) in [alexandre-abrioux/webextension-helper](https://github.com/alexandre-abrioux/webextension-helper)
+4. 🔒 Closed issue [#1](https://github.com/alexandre-abrioux/webextension-helper/issues/1) in [alexandre-abrioux/webextension-helper](https://github.com/alexandre-abrioux/webextension-helper)
 5. 💪 Opened PR [#10](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/pull/10) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
 <!--END_SECTION:activity-->
 
