@@ -55,7 +55,7 @@ Feel free to reach out on [LinkedIn]!
 
 - Maintainer of [blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim), a [blink.cmp](https://github.com/alexandre-abrioux/blink.cmp) source for NPM package completion in Neovim
 - Contributed to [blink.cmp](https://github.com/Saghen/blink.cmp), a completion plugin for Neovim - [#1678](https://github.com/Saghen/blink.cmp/pull/1678) - [#1751](https://github.com/Saghen/blink.cmp/pull/1751)
-- Contributed to [code-bridge.nvim](https://github.com/samir-roy/code-bridge.nvim), a Neovim plugin to interact with Claude Code in tmux - [#19](https://github.com/samir-roy/code-bridge.nvim/pull/19)
+- Contributed to [code-bridge.nvim](https://github.com/samir-roy/code-bridge.nvim), a Neovim plugin to interact with Claude Code in tmux - [#19](https://github.com/samir-roy/code-bridge.nvim/pull/19) - [#21](https://github.com/samir-roy/code-bridge.nvim/pull/21)
 - Contributed to [vgit.nvim](https://github.com/tanvirtin/vgit.nvim), a Git plugin for Neovim - [#440](https://github.com/tanvirtin/vgit.nvim/pull/440)
 
 #### Misc
