@@ -153,11 +153,11 @@ My submission to Gitcoin's [Hack New Golem bounty](https://gitcoin.co/issue/gole
   <summary>:zap: Recent GitHub Activity (public repositories only)</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#91](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/91) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
-2. 💪 Opened PR [#91](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/91) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
-3. 🎉 Merged PR [#90](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/90) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
-4. 💪 Opened PR [#90](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/90) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
-5. 🎉 Merged PR [#89](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/89) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
+1. 🎉 Merged PR [#96](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/96) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
+2. 💪 Opened PR [#96](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/96) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
+3. 🎉 Merged PR [#95](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/95) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
+4. ❌ Closed PR [#83](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/83) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
+5. 💪 Opened PR [#95](https://github.com/alexandre-abrioux/soundcloud-reverse/pull/95) in [alexandre-abrioux/soundcloud-reverse](https://github.com/alexandre-abrioux/soundcloud-reverse)
 <!--END_SECTION:activity-->
 
 </details>
