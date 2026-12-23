@@ -153,11 +153,11 @@ My submission to Gitcoin's [Hack New Golem bounty](https://gitcoin.co/issue/gole
   <summary>:zap: Recent GitHub Activity (public repositories only)</summary>
   
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#272](https://github.com/archie-judd/agent-sandbox.nix/issues/272) in [archie-judd/agent-sandbox.nix](https://github.com/archie-judd/agent-sandbox.nix)
-2. 🚀 Published release [v0.4.1](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/releases/tag/v0.4.1) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
-3. 🎉 Merged PR [#17](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/pull/17) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
-4. 🎉 Merged PR [#18](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/pull/18) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
-5. 💪 Opened PR [#18](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/pull/18) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
+1. 🗣 Commented on [#272](https://github.com/archie-judd/agent-sandbox.nix/issues/272#issuecomment-7961700323) in [archie-judd/agent-sandbox.nix](https://github.com/archie-judd/agent-sandbox.nix)
+2. ❗ Opened issue [#272](https://github.com/archie-judd/agent-sandbox.nix/issues/272) in [archie-judd/agent-sandbox.nix](https://github.com/archie-judd/agent-sandbox.nix)
+3. 🚀 Published release [v0.4.1](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/releases/tag/v0.4.1) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
+4. 🎉 Merged PR [#17](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/pull/17) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
+5. 🎉 Merged PR [#18](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim/pull/18) in [alexandre-abrioux/blink-cmp-npm.nvim](https://github.com/alexandre-abrioux/blink-cmp-npm.nvim)
 <!--END_SECTION:activity-->
 
 </details>
